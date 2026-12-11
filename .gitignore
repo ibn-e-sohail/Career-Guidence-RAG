@@ -1,0 +1,86 @@
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.local
+*.key
+*.pem
+
+# ==========================================
+# Python Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+.venv-1/
+
+# ==========================================
+# Python Artifacts
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ==========================================
+# Jupyter Notebooks (if used later)
+# ==========================================
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# ==========================================
+# IDE & Editor Files
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Project Specific: Data & Vector Stores
+# ==========================================
+# Never commit the vector DB; it can be rebuilt from source docs
+chroma_db/
+temp_uploads/
+data/sample_docs/
+*.pdf
+*.txt
+
+# ==========================================
+# Logs & Testing
+# ==========================================
+logs/
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ==========================================
+# Streamlit Specific
+# ==========================================
+.streamlit/secrets.toml
